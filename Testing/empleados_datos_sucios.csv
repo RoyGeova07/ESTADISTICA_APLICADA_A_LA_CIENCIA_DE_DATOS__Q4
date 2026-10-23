@@ -1,0 +1,22 @@
+Empleado,Departamento,Edad,Ingreso,Satisfaccion
+E01,Ventas,25.0,18000.0,Alta
+E02,Finanzas,31.0,24000.0,Media
+E03,TI,,27000.0,Alta
+E04,Ventas,42.0,32000.0,Media
+E05,Recursos Humanos,36.0,26000.0,Baja
+E06,TI,28.0,29000.0,Alta
+E07,Finanzas,34 años,31000.0,Media
+E08,Ventas,27.0,,Alta
+E09,TI,45.0,35000.0,Media
+E10,ti,39.0,28000.0,Alta
+E11,Ventas,24.0,19500.0,Baja
+E12,,33.0,25000.0,Media
+E13,TI,30.0,30000.0,Alta
+E14,Ventas,41.0,33000.0,Media
+E15,Recursos Humanos,37.0,27500.0,
+E16,TI,26.0,22000.0,Media
+E17,Finanzas,35.0,28500.0,Baja
+E18,Ventas,29.0,23000.0,Alta
+E19,TI,32.0,250000.0,Media
+E20,Finanzas,44.0,34000.0,Alta
+E05,Recursos Humanos,36.0,26000.0,Baja
