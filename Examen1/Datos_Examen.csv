@@ -1,0 +1,134 @@
+﻿ID,Edad,Carrera,Jornada,Horas_Estudio,Promedio,Tiempo_Transporte,Trabaja
+E001,27,Mercadotecnia,Vespertina,20.0,70.7,22,Sí
+E002,24,Ingeniería Industrial,Matutina,14.4,79.2,16,No
+E003,26,Administración de Empresas,Vespertina,11.7,76.7,67,No
+E004,26,Mercadotecnia,Matutina,11.0,79.5,29,No
+E005,21,Ingeniería Industrial,Matutina,19.0,83.8,18,No
+E006,24,Administración de Empresas,Matutina,19.6,79.9,50,No
+E007,20,Administración de Empresas,Matutina,2.0,66.6,35,No
+E008,18,Ingeniería en Sistemas,Matutina,20.7,84.6,54,No
+E009,28,Ingeniería Industrial,Nocturna,9.1,68.6,46,Sí
+E010,19,Administración de Empresas,Vespertina,15.9,68.5,25,No
+E011,18,Ingeniería Industrial,Nocturna,5.9,61.9,60,Sí
+E012,26,Administración de Empresas,Vespertina,16.5,79.1,17,No
+E013,21,Ingeniería Industrial,Matutina,6.1,78.7,34,No
+E014,26,Administración de Empresas,Vespertina,22.3,83.9,48,Sí
+E015,25,Mercadotecnia,Vespertina,5.2,60.4,19,Sí
+E016,23,Ingeniería Industrial,Vespertina,14.4,82.9,22,Sí
+E017,19,Matemáticas,Vespertina,6.0,64.7,38,Sí
+E018,21,Ingeniería Industrial,Vespertina,9.9,69.8,35,Sí
+E019,29,Ingeniería Industrial,Matutina,13.8,82.2,26,Sí
+E020,23,Ingeniería Industrial,Matutina,21.8,81.7,22,No
+E021,20,Mercadotecnia,Matutina,6.8,61.6,39,No
+E022,23,Administración de Empresas,Nocturna,8.2,72.9,59,Sí
+E023,21,Ingeniería en Sistemas,Matutina,6.6,79.0,36,No
+E024,24,Matemáticas,Matutina,8.6,58.7,24,No
+E025,19,Administración de Empresas,Vespertina,13.0,77.4,35,No
+E026,23,Administración de Empresas,Matutina,14.1,80.3,25,No
+E027,19,Ingeniería Industrial,Nocturna,13.1,72.8,32,No
+E028,20,Administración de Empresas,Vespertina,18.8,85.4,37,No
+E029,21,Administración de Empresas,Vespertina,21.2,74.8,45,No
+E030,22,Mercadotecnia,Vespertina,2.0,71.1,30,Sí
+E031,21,Ingeniería en Sistemas,Nocturna,6.2,59.6,36,Sí
+E032,24,Ingeniería en Sistemas,Matutina,14.5,74.9,48,No
+E033,23,Ingeniería Industrial,Matutina,16.4,66.6,95,No
+E034,25,Ingeniería Industrial,Nocturna,7.7,93.6,63,Sí
+E035,22,Administración de Empresas,Vespertina,21.7,98.0,32,No
+E036,19,Mercadotecnia,Matutina,18.9,84.4,36,No
+E037,22,Matemáticas,Matutina,22.4,95.5,80,No
+E038,24,Ingeniería en Sistemas,Vespertina,15.2,87.0,36,No
+E039,18,Administración de Empresas,Vespertina,2.0,74.3,38,No
+E040,25,Administración de Empresas,Matutina,7.5,72.2,31,Sí
+E041,24,Administración de Empresas,Nocturna,16.6,76.8,27,No
+E042,25,Mercadotecnia,Nocturna,20.6,97.2,27,Sí
+E043,21,Ingeniería en Sistemas,Vespertina,10.3,76.1,17,Sí
+E044,19,Ingeniería Industrial,Matutina,14.7,90.7,67,No
+E045,25,Mercadotecnia,Matutina,6.6,64.3,41,No
+E046,19,Mercadotecnia,Vespertina,2.5,76.2,46,No
+E047,21,Ingeniería en Sistemas,Matutina,15.7,82.6,36,No
+E048,21,Ingeniería Industrial,Nocturna,6.8,61.2,75,Sí
+E049,28,Ingeniería Industrial,Matutina,13.5,83.6,34,No
+E050,22,Administración de Empresas,Nocturna,19.4,79.1,35,No
+E051,22,Administración de Empresas,Vespertina,15.8,69.3,37,Sí
+E052,29,Ingeniería en Sistemas,Matutina,7.5,59.7,34,No
+E053,21,Ingeniería Industrial,Nocturna,19.1,77.9,51,Sí
+E054,23,Ingeniería Industrial,Matutina,17.4,82.3,18,No
+E055,26,Matemáticas,Matutina,13.8,80.0,36,No
+E056,19,Mercadotecnia,Nocturna,11.6,79.7,70,No
+E057,18,Mercadotecnia,Matutina,16.8,95.8,40,No
+E058,18,Administración de Empresas,Matutina,12.6,61.3,35,No
+E059,19,Administración de Empresas,Vespertina,6.8,89.7,20,No
+E060,24,Mercadotecnia,Matutina,5.8,61.2,17,No
+E061,24,Ingeniería Industrial,Vespertina,17.2,77.8,29,No
+E062,20,Ingeniería Industrial,Nocturna,10.1,82.2,42,No
+E063,18,Matemáticas,Vespertina,19.3,82.3,27,No
+E064,22,Administración de Empresas,Matutina,10.2,71.1,21,No
+E065,28,Administración de Empresas,Nocturna,7.0,81.5,41,Sí
+E066,24,Ingeniería en Sistemas,Vespertina,15.4,65.9,24,No
+E067,26,Ingeniería Industrial,Vespertina,14.4,79.7,44,No
+E068,23,Ingeniería Industrial,Matutina,9.7,64.6,21,No
+E069,23,Ingeniería Industrial,Nocturna,5.4,75.4,31,Sí
+E070,20,Ingeniería en Sistemas,Nocturna,6.6,64.7,10,No
+E071,28,Ingeniería Industrial,Vespertina,16.0,81.9,14,Sí
+E072,20,Mercadotecnia,Nocturna,12.2,78.4,47,Sí
+E073,28,Administración de Empresas,Nocturna,19.3,84.7,21,No
+E074,22,Administración de Empresas,Nocturna,10.6,81.9,72,Sí
+E075,28,Matemáticas,Nocturna,8.1,78.2,26,Sí
+E076,24,Ingeniería en Sistemas,Vespertina,22.1,92.6,74,Sí
+E077,19,Ingeniería en Sistemas,Nocturna,9.6,85.5,30,Sí
+E078,20,Matemáticas,Matutina,6.3,62.3,61,No
+E079,30,Ingeniería Industrial,Vespertina,14.3,83.4,60,No
+E080,19,Ingeniería Industrial,Nocturna,10.8,69.9,55,No
+E081,24,Ingeniería Industrial,Vespertina,10.0,71.6,47,No
+E082,21,Matemáticas,Nocturna,22.5,87.2,25,Sí
+E083,23,Ingeniería Industrial,Vespertina,11.5,77.1,24,Sí
+E084,22,Administración de Empresas,Vespertina,4.3,68.1,36,No
+E085,23,Administración de Empresas,Vespertina,8.6,69.1,32,No
+E086,26,Matemáticas,Nocturna,12.9,62.8,28,Sí
+E087,22,Mercadotecnia,Nocturna,17.5,84.0,30,No
+E088,25,Administración de Empresas,Vespertina,17.9,82.3,35,No
+E089,22,Matemáticas,Matutina,19.8,84.4,38,No
+E090,23,Ingeniería Industrial,Nocturna,29.5,91.7,39,No
+E091,18,Matemáticas,Vespertina,15.9,78.8,52,Sí
+E092,20,Ingeniería Industrial,Vespertina,7.0,70.2,43,Sí
+E093,25,Administración de Empresas,Matutina,15.2,64.8,15,No
+E094,19,Ingeniería en Sistemas,Nocturna,15.3,85.6,56,Sí
+E095,29,Ingeniería Industrial,Vespertina,12.7,63.6,65,Sí
+E096,18,Administración de Empresas,Vespertina,16.4,70.2,31,No
+E097,18,Ingeniería Industrial,Nocturna,8.6,91.8,30,No
+E098,21,Ingeniería en Sistemas,Nocturna,16.5,84.1,42,Sí
+E099,25,Matemáticas,Nocturna,3.6,75.5,37,Sí
+E100,18,Ingeniería Industrial,Vespertina,11.4,73.0,33,No
+E101,22,Ingeniería en Sistemas,Matutina,11.2,69.8,34,No
+E102,22,Ingeniería Industrial,Nocturna,15.2,68.3,30,Sí
+E103,29,Ingeniería en Sistemas,Vespertina,13.5,81.7,52,No
+E104,23,Mercadotecnia,Matutina,16.2,89.3,41,No
+E105,19,Administración de Empresas,Matutina,19.9,75.3,25,No
+E106,18,Administración de Empresas,Nocturna,6.2,66.4,36,Sí
+E107,21,Ingeniería en Sistemas,Vespertina,13.6,57.4,60,Sí
+E108,22,Ingeniería en Sistemas,Nocturna,2.0,60.2,14,Sí
+E109,18,Ingeniería Industrial,Vespertina,10.4,81.9,33,Sí
+E110,23,Matemáticas,Matutina,15.1,68.3,74,No
+E111,21,Administración de Empresas,Matutina,9.1,60.4,30,No
+E112,28,Mercadotecnia,Matutina,3.0,71.3,48,Sí
+E113,22,Ingeniería Industrial,Vespertina,7.0,69.0,72,No
+E114,21,Ingeniería Industrial,Matutina,8.2,63.4,28,No
+E115,26,Ingeniería en Sistemas,Matutina,2.9,49.0,32,No
+E116,18,Ingeniería Industrial,Vespertina,13.5,75.9,19,No
+E117,25,Mercadotecnia,Matutina,13.9,88.7,25,No
+E118,31,Administración de Empresas,Matutina,15.3,74.9,27,No
+E119,18,Ingeniería Industrial,Vespertina,15.4,87.6,22,No
+E120,22,Ingeniería Industrial,Matutina,15.5,74.5,45,No
+E121,21,Ingeniería en Sistemas,Vespertina,6.8,69.5,51,No
+E122,29,Ingeniería Industrial,Matutina,2.6,67.1,39,No
+E123,21,Ingeniería en Sistemas,Nocturna,7.8,79.0,30,Sí
+E124,19,Ingeniería en Sistemas,Matutina,8.2,86.1,19,No
+E125,21,Mercadotecnia,Vespertina,9.3,75.2,43,No
+E126,21,Ingeniería en Sistemas,Matutina,13.0,72.5,24,No
+E127,21,Matemáticas,Nocturna,15.8,81.5,37,No
+E128,28,Ingeniería en Sistemas,Matutina,6.0,71.3,42,Sí
+E129,22,Matemáticas,Matutina,19.5,63.1,17,Sí
+E130,19,Administración de Empresas,Vespertina,14.7,75.5,24,Sí
+E131,28,Mercadotecnia,Vespertina,5.6,69.7,15,No
+E132,25,Matemáticas,Vespertina,12.5,70.6,33,No
+E133,22,Administración de Empresas,Matutina,17.4,82.2,18,No
